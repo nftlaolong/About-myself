@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Laolong_eth - AI Product Manager, artist and creative product builder based in Shenzhen / Guangzhou."
+    />
+    <meta name="theme-color" content="#070807" />
+    <meta property="og:title" content="Laolong_eth - AI Product Manager & Artist" />
+    <meta
+      property="og:description"
+      content="From visual instinct to productized AI solutions."
+    />
+    <meta property="og:image" content="assets/laolong-mountain.jpg" />
+    <title>Laolong_eth - AI Product Manager & Artist</title>
+    <script>
+      document.documentElement.classList.add("motion-ready");
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="light-field" aria-hidden="true"></canvas>
+    <div class="ambient-layer" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark">L</span>
+        <span>
+          <strong>Laolong_eth</strong>
+          <small>AI PM / Creative Systems</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#story"><span class="zh">简介</span><span class="en">Story</span></a>
+        <a href="#method"><span class="zh">方法</span><span class="en">Method</span></a>
+        <a href="#resume"><span class="zh">履历</span><span class="en">Resume</span></a>
+        <a href="#works"><span class="zh">项目</span><span class="en">Work</span></a>
+        <a href="#contact"><span class="zh">联系</span><span class="en">Contact</span></a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Toggle language">
+        <span class="zh">EN</span>
+        <span class="en">中文</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow reveal">Product Manager / AIGC / Visual Artist / Web3 Native</p>
+          <h1 id="hero-title" class="reveal">
+            <span class="zh">把视觉直觉，<br />变成可落地的<br />AI 产品方案。</span>
+            <span class="en">Turning visual instinct<br />into AI product<br />solutions that ship.</span>
+          </h1>
+          <p class="hero-copy reveal">
+            <span class="zh">
+              我是 Laolong_eth，鲁迅美术学院版画背景，从绘画、墙绘、刺青和美术教学一路走到 AI 产品经理。
+              我更关注需求洞察、场景拆解、MVP 验证、功能优先级、增长指标和商业化闭环，把 AI 能力包装成用户真的用得起来的产品解决方案。
+            </span>
+            <span class="en">
+              I am Laolong_eth, a printmaking-trained artist who moved through painting, murals,
+              tattooing and teaching into AI product management. I focus on discovery, scenario
+              framing, MVP validation, prioritization, growth metrics and commercial delivery.
+            </span>
+          </p>
+          <div class="hero-actions reveal">
+            <a class="action primary" href="#works">
+              <span class="zh">查看项目</span><span class="en">View work</span>
+            </a>
+            <a class="action ghost" href="#contact">
+              <span class="zh">联系我</span><span class="en">Contact</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Identity panel">
+          <div class="photo-card">
+            <picture>
+              <source srcset="assets/laolong-mountain-small.jpg" media="(max-width: 680px)" />
+              <img src="assets/laolong-mountain.jpg" alt="Laolong_eth 在雪山湖边的个人照片" />
+            </picture>
+            <div class="photo-caption">
+              <span>Laolong_eth</span>
+              <strong>Art x Product x AI</strong>
+            </div>
+          </div>
+          <div class="panel-row">
+            <div class="signal-card">
+              <span>Current base</span>
+              <strong>Shenzhen / Guangzhou</strong>
+            </div>
+            <div class="system-map" aria-hidden="true">
+              <span class="node node-a">Art</span>
+              <span class="node node-b">User</span>
+              <span class="node node-c">AI</span>
+              <span class="node node-d">Business</span>
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none" role="presentation">
+                <path class="map-link map-link-soft" d="M16 26 C35 18 57 28 84 30" />
+                <path class="map-link map-link-soft" d="M16 74 C36 64 56 48 84 30" />
+                <path class="map-link map-link-primary" d="M16 26 C36 12 47 58 84 74" />
+                <path class="map-link map-link-soft" d="M16 74 C38 74 58 76 84 74" />
+                <path class="map-link map-link-soft" d="M16 26 L16 74" />
+                <path class="map-link map-link-soft" d="M84 30 L84 74" />
+              </svg>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="signal-strip" aria-label="Identity keywords">
+        <div class="ticker">
+          <div class="ticker-track">
+            <span>JTBD</span>
+            <span>Opportunity Solution Tree</span>
+            <span>RICE</span>
+            <span>AARRR</span>
+            <span>MVP</span>
+            <span>PRD</span>
+            <span>AIGC Workflow</span>
+            <span>LUI + GUI</span>
+            <span>Creative Tools</span>
+            <span>Tattoo</span>
+            <span>Printmaking</span>
+            <span>Web3</span>
+          </div>
+          <div class="ticker-track" aria-hidden="true">
+            <span>JTBD</span>
+            <span>Opportunity Solution Tree</span>
+            <span>RICE</span>
+            <span>AARRR</span>
+            <span>MVP</span>
+            <span>PRD</span>
+            <span>AIGC Workflow</span>
+            <span>LUI + GUI</span>
+            <span>Creative Tools</span>
+            <span>Tattoo</span>
+            <span>Printmaking</span>
+            <span>Web3</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section story-section">
+        <div class="section-kicker reveal">01 / Story</div>
+        <div class="story-grid">
+          <h2 class="section-title reveal">
+            <span class="zh">一个画家型产品经理：对画面敏感，对问题更敏感。</span>
+            <span class="en">A painter-shaped PM: sensitive to visuals, sharper with problems.</span>
+          </h2>
+          <div class="story-copy reveal">
+            <p class="zh">
+              我的底层能力来自视觉训练：小时候开始画画，后来读版画，做过墙绘、纹身，也做过美术培训班老师。
+              这些经历让我习惯观察人、材料、情绪和表达方式，也让我在做创意工具时能更快理解用户真实卡点。
+            </p>
+            <p class="zh">
+              进入 AI 产品以后，我不是把自己定位成算法工程师，而是做“技术能力到产品价值”的翻译者：
+              和算法、设计、研发、运营一起，把模型能力拆成场景、流程、交互、指标和商业交付。
+            </p>
+            <p class="zh">
+              我也经历过虚拟货币和 NFT 周期，持有过一些今天不太值钱但仍然有故事的 NFT。
+              这段经历让我更清楚：概念会起落，真正留下来的，是能改变用户行为的产品机制。
+            </p>
+            <p class="en">
+              My foundation is visual training: drawing since childhood, printmaking in college,
+              then murals, tattooing and art teaching. That history trained me to observe people,
+              materials, emotions and forms of expression.
+            </p>
+            <p class="en">
+              In AI products, I do not position myself as an algorithm engineer. I work as a translator
+              between technical capability and product value, turning models into scenarios, flows,
+              interfaces, metrics and delivery plans.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="method" class="section method-section">
+        <div class="section-kicker reveal">02 / Product Method</div>
+        <h2 class="section-title reveal">
+          <span class="zh">我更擅长把不确定性，整理成产品可以推进的秩序。</span>
+          <span class="en">I turn uncertainty into a product order the team can move through.</span>
+        </h2>
+        <div class="method-grid">
+          <article class="method-item reveal">
+            <span class="item-index">01</span>
+            <h3>Discovery</h3>
+            <p class="zh">用 JTBD、用户旅程、访谈和日志分析明确“用户为什么要做这件事”，把模糊需求压缩成可验证问题。</p>
+            <p class="en">Use JTBD, journeys, interviews and logs to clarify why users need the product and turn fuzzy demand into testable problems.</p>
+          </article>
+          <article class="method-item reveal">
+            <span class="item-index">02</span>
+            <h3>Solution Design</h3>
+            <p class="zh">用 Opportunity Solution Tree、MVP 和原型，把模型能力落成任务链路、信息架构、交互状态和异常兜底。</p>
+            <p class="en">Use OST, MVPs and prototypes to translate model capability into task flows, IA, interaction states and fallback paths.</p>
+          </article>
+          <article class="method-item reveal">
+            <span class="item-index">03</span>
+            <h3>Prioritization</h3>
+            <p class="zh">用 RICE、影响面、研发成本和数据漏斗判断先做什么，避免 AI 产品陷入“什么都能做”的幻觉。</p>
+            <p class="en">Use RICE, impact, engineering cost and funnel data to decide what matters first and avoid the “AI can do everything” trap.</p>
+          </article>
+          <article class="method-item reveal">
+            <span class="item-index">04</span>
+            <h3>Growth Loop</h3>
+            <p class="zh">围绕 AARRR、导出转化、留存、任务完成率和满意度做迭代，让产品不止好看，也能被业务验证。</p>
+            <p class="en">Iterate around AARRR, export conversion, retention, task completion and satisfaction so the product is validated by business.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section focus-section" aria-labelledby="focus-title">
+        <div class="section-kicker reveal">03 / Focus</div>
+        <h2 id="focus-title" class="section-title reveal">
+          <span class="zh">我现在主要做三类产品工作</span>
+          <span class="en">Three product jobs I focus on</span>
+        </h2>
+        <div class="focus-grid">
+          <article class="focus-item reveal">
+            <span class="item-index">A</span>
+            <h3>AI 产品化</h3>
+            <p class="zh">理解 Agent、ReAct、Tool Use、ComfyUI、LoRA 等能力边界，并把它们转译成用户能理解、团队能实现的产品方案。</p>
+            <p class="en">Understand the boundaries of Agents, ReAct, Tool Use, ComfyUI and LoRA, then translate them into usable product solutions.</p>
+          </article>
+          <article class="focus-item reveal">
+            <span class="item-index">B</span>
+            <h3>创作工具体验</h3>
+            <p class="zh">把语言指令、可视化编辑、素材生成、任务状态和结果反馈串成更顺的创作流程，降低用户表达成本。</p>
+            <p class="en">Connect language commands, visual editing, asset generation, task states and feedback into smoother creative workflows.</p>
+          </article>
+          <article class="focus-item reveal">
+            <span class="item-index">C</span>
+            <h3>商业化交付</h3>
+            <p class="zh">从 C 端增长到 B 端 POC，把需求、报价、私有化部署、验收指标和续约价值放进同一张产品地图。</p>
+            <p class="en">From C-end growth to B-end POCs, align demand, pricing, private deployment, acceptance metrics and renewal value.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume" class="section resume-section">
+        <div class="section-kicker reveal">04 / Resume</div>
+        <div class="resume-layout">
+          <div>
+            <h2 class="section-title reveal">
+              <span class="zh">从身体、墙面、画布，到屏幕里的 AI 工作流。</span>
+              <span class="en">From skin, walls and canvas to AI workflows on screen.</span>
+            </h2>
+            <div class="timeline" aria-label="Career timeline">
+              <article class="timeline-item reveal">
+                <time>2025.04 - 2026.01</time>
+                <h3>稿定科技 / AI 工具及产品经理</h3>
+                <p class="zh">负责稿定 AI 创作平台的 Agent 创作系统与 AI 工具体验，推进从用户需求、交互方案、功能拆解到数据验证的产品闭环。</p>
+                <p class="en">Owned Agent creation and AI tool experiences for gaoding.art, driving the loop from user needs and interaction design to feature breakdown and data validation.</p>
+              </article>
+              <article class="timeline-item reveal">
+                <time>2023.07 - 2025.03</time>
+                <h3>瑞云科技 / AI 产品经理</h3>
+                <p class="zh">负责云界 AI 与企业级 AIGC 私有化方案，覆盖创作社区、模型能力包装、管理后台、POC 验证与商业交付。</p>
+                <p class="en">Owned Yunjie AI and enterprise AIGC solutions across creator community, model packaging, admin systems, POC validation and delivery.</p>
+              </article>
+              <article class="timeline-item reveal">
+                <time>2022.09 - 2023.06</time>
+                <h3>谷德数字 / 美术项目经理</h3>
+                <p class="zh">负责实体文创卡牌产品线，引入 SD/Midjourney 辅助设计，缩短设计周期，并完成销售验证。</p>
+                <p class="en">Managed IP card products, introduced SD/Midjourney-assisted production, shortened design cycles and validated sales.</p>
+              </article>
+              <article class="timeline-item reveal">
+                <time>2021.09 - 2022.08</time>
+                <h3>0号社区 / Web3 NFT 项目经理</h3>
+                <p class="zh">主导 NFT 艺术风格、玩法机制与社群运营，理解稀缺性、身份感、社区共识和交易行为如何共同塑造产品。</p>
+                <p class="en">Directed NFT aesthetics, mechanics and community operations, learning how scarcity, identity, consensus and transactions shape a product.</p>
+              </article>
+              <article class="timeline-item reveal">
+                <time>2016.08 - 2022.06</time>
+                <h3>刺青 / 墙绘 / 艺术教育</h3>
+                <p class="zh">创立 JIAJI 甲己刺青工作室与沈阳鲁艺兄弟墙绘工作室，也做过美术培训教学，长期保持手工、图案和空间表达实践。</p>
+                <p class="en">Founded JIAJI Tattoo Studio and a mural studio in Shenyang, taught art classes and maintained a long practice in linework and spatial expression.</p>
+              </article>
+            </div>
+          </div>
+          <aside class="resume-side reveal" aria-label="Profile facts">
+            <div class="side-block">
+              <h3><span class="zh">教育</span><span class="en">Education</span></h3>
+              <p>鲁迅美术学院 / 版画专业<br />2012.09 - 2016.07</p>
+              <p class="muted zh">学士学位；新锐版画艺术家。</p>
+              <p class="muted en">BFA in Printmaking; emerging printmaking artist.</p>
+            </div>
+            <div class="side-block">
+              <h3><span class="zh">我懂但不装成工程师</span><span class="en">Tech literate, product first</span></h3>
+              <p class="zh">熟悉 AIGC / Agent 相关技术概念，能和算法、研发沟通边界、成本、效果与验收标准。</p>
+              <p class="en">Fluent enough in AIGC and Agent concepts to discuss boundaries, cost, quality and acceptance criteria with technical teams.</p>
+            </div>
+            <div class="skill-cloud" aria-label="Skills">
+              <span>PRD</span><span>Prototype</span><span>RICE</span><span>JTBD</span><span>AARRR</span>
+              <span>Figma</span><span>Axure</span><span>Prompt</span><span>SQL</span><span>ComfyUI</span><span>SD</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="works" class="section works-section">
+        <div class="section-kicker reveal">05 / Selected Work</div>
+        <h2 class="section-title reveal">
+          <span class="zh">代表项目：重点不是炫技，而是把能力变成结果。</span>
+          <span class="en">Selected work: not showing off tech, but turning capability into outcomes.</span>
+        </h2>
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <div class="work-tag">AI Tool / Productization</div>
+            <h3>稿定 AI 创作系统</h3>
+            <p class="zh">围绕 AI 创作任务设计产品结构、交互路径与数据分析体系，让复杂能力通过更清晰的任务流被用户调用。</p>
+            <p class="en">Designed product structure, interaction paths and analytics for AI creation tasks, making complex capability accessible through clearer flows.</p>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-tag">AIGC / Community</div>
+            <h3>云界 AI 创作社区</h3>
+            <p class="zh">0-1 推出创意二维码、AI 数字人像写真、LCM 实时绘画等功能，用差异化场景提升参与度与 UGC。</p>
+            <p class="en">Launched QR art, AI portrait photography and LCM real-time painting from 0-1, using differentiated scenarios to increase engagement and UGC.</p>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-tag">Enterprise / POC</div>
+            <h3>企业级 AIGC 私有化方案</h3>
+            <p class="zh">面向影视、工业与汽车设计客户，梳理角色权限、模型管理、创作前台和验收指标，推动 POC 与成交。</p>
+            <p class="en">For film, industrial and automotive clients, shaped roles, model management, creation front-end and acceptance metrics to support POCs and deals.</p>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-tag">Collectibles / Web3</div>
+            <h3>NFT 与实体文创卡牌</h3>
+            <p class="zh">从视觉风格、玩法机制、稀有度体系到社群运营，探索艺术资产如何形成可传播、可交易的产品结构。</p>
+            <p class="en">Explored how visual style, mechanics, rarity and community operations turn art assets into shareable and tradable product structures.</p>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-tag">Body / Wall</div>
+            <h3>甲己刺青与墙绘工作室</h3>
+            <p class="zh">从皮肤到墙面，长期做线条、构图与空间表达。这部分经验继续影响我的产品审美和用户体验判断。</p>
+            <p class="en">From skin to walls, years of linework, composition and spatial expression still shape my taste and UX judgment.</p>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-tag">Teaching / Method</div>
+            <h3>美术培训与创作方法</h3>
+            <p class="zh">把复杂创作能力拆成可学习步骤，也让我习惯把产品功能拆成可理解、可上手、可反馈的用户路径。</p>
+            <p class="en">Teaching art trained me to decompose creative ability into learnable steps, a habit that now informs product flows.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section metrics-section" aria-labelledby="metrics-title">
+        <div class="section-kicker reveal">06 / Evidence</div>
+        <h2 id="metrics-title" class="section-title reveal">
+          <span class="zh">一些已经被验证过的数字结果。</span>
+          <span class="en">A few validated product outcomes.</span>
+        </h2>
+        <div class="metric-grid">
+          <div class="metric reveal"><strong>92%</strong><span class="zh">意图识别准确率</span><span class="en">intent accuracy</span></div>
+          <div class="metric reveal"><strong>30%</strong><span class="zh">导出转化率</span><span class="en">export conversion</span></div>
+          <div class="metric reveal"><strong>95%</strong><span class="zh">任务完成率</span><span class="en">task completion</span></div>
+          <div class="metric reveal"><strong>1000万+</strong><span class="zh">B 端累计成交</span><span class="en">B2B revenue</span></div>
+          <div class="metric reveal"><strong>50%</strong><span class="zh">迭代周期缩短</span><span class="en">shorter cycles</span></div>
+          <div class="metric reveal"><strong>33k+</strong><span class="zh">Web3 活跃用户</span><span class="en">Web3 active users</span></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-content reveal">
+          <p class="section-kicker">07 / Contact</p>
+          <h2 class="section-title">
+            <span class="zh">如果你在做 AI 相关产品、软硬结合、Agent 或新的交互体验，我们可以聊聊。</span>
+            <span class="en">If you are building AI products, hardware-software systems, Agents or new interaction experiences, let’s talk.</span>
+          </h2>
+          <p class="contact-copy zh">
+            我在深圳 / 广州。更喜欢讨论具体问题、具体用户、具体场景，然后把它们推进成可验证、可落地的产品方案。
+          </p>
+          <p class="contact-copy en">
+            Based in Shenzhen / Guangzhou. I prefer concrete problems, users and scenarios, then turning them into testable, shippable product plans.
+          </p>
+        </div>
+        <div class="contact-links reveal" aria-label="Social links">
+          <div class="contact-card">
+            <span>Email</span>
+            <strong>sunlianlong322@gmail.com</strong>
+            <button class="copy-button" type="button" data-copy="sunlianlong322@gmail.com" data-label="复制邮箱" data-copied-label="邮箱已复制" aria-label="复制邮箱">
+              <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="10" height="10" rx="2"></rect>
+                <path d="M6 16H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <svg class="check-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="contact-card">
+            <span>Phone</span>
+            <strong>+86 13052718320</strong>
+            <button class="copy-button" type="button" data-copy="+86 13052718320" data-label="复制电话" data-copied-label="电话已复制" aria-label="复制电话">
+              <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="10" height="10" rx="2"></rect>
+                <path d="M6 16H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <svg class="check-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7"></path>
+              </svg>
+            </button>
+          </div>
+          <a class="contact-card contact-link" href="https://github.com/nftlaolong" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <strong>github.com/nftlaolong</strong>
+          </a>
+          <a class="contact-card contact-link" href="https://x.com/laolong_eth" target="_blank" rel="noreferrer">
+            <span>X / Twitter</span>
+            <strong>x.com/laolong_eth</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Laolong_eth</span>
+      <span>AI Product Manager / Visual Artist / Shenzhen - Guangzhou</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
